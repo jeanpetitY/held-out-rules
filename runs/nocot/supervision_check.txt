@@ -1,0 +1,4 @@
+condition: No-CoT
+assistant target starts with <think>: False
+supervised token decoding contains <think>: False
+supervised target preview: Green R<|eot_id|>

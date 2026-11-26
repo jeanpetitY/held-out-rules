@@ -1,0 +1,8 @@
+condition: MetaMine
+assistant target starts with <think>: True
+supervised token decoding contains <think>: True
+supervised target preview: <think>
+The question asks for the 'at location' of the evaluation result 12.167 (paper R707456).
+Facts in the knowledge graph:
+- (descriptive application 009 of paper R707456, applied at location, the location "Green R" (paper R707456))
+- (descriptive application 009 of paper R707456, has evaluation

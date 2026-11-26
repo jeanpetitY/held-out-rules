@@ -1,0 +1,13 @@
+{
+  "train": "data/train_nocot.jsonl",
+  "test": "data/test.jsonl",
+  "output": "runs/nocot",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "epochs": 3,
+  "lr": 0.0002,
+  "max_length": 2048,
+  "batch_size": 1,
+  "grad_accum": 8,
+  "max_new_tokens": 512,
+  "no_4bit": false
+}

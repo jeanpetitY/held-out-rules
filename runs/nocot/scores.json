@@ -1,0 +1,2899 @@
+{
+  "n": 482,
+  "Hits@Hard": 0.6348547717842323,
+  "F1": 0.6717914189364672,
+  "per_question": [
+    {
+      "id": "train_0002",
+      "final_answer": "wind power density",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0003",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0004",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0005",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0006",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0007",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0008",
+      "final_answer": "wind power density",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0016",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0020",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0023",
+      "final_answer": "Meteorological station Poprad",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0031",
+      "final_answer": "Solar energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0033",
+      "final_answer": "Mean bias error (MBE), Global performance indicator (GPI), Root mean square error (RMSE)",
+      "Hits@Hard": 0.0,
+      "F1": 0.8571428571428571
+    },
+    {
+      "id": "train_0035",
+      "final_answer": "wind power density",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0040",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0043",
+      "final_answer": "wind power density",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0044",
+      "final_answer": "Capacity factor, Volumetric flow rate",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0050",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0054",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0055",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0057",
+      "final_answer": "wind power density",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0063",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0067",
+      "final_answer": "1.156, 1.025, 1.293, 1.316, 1.340, 1.438, 1.528, 2.606, 2.734, 2.821, 2.841, 2.927",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0075",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0083",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0090",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0091",
+      "final_answer": "Chemoga cross-flow hydropower assessment case, Huluka cross-flow hydropower assessment case",
+      "Hits@Hard": 1.0,
+      "F1": 0.8
+    },
+    {
+      "id": "train_0094",
+      "final_answer": "wind power density",
+      "Hits@Hard": 1.0,
+      "F1": 0.4
+    },
+    {
+      "id": "train_0097",
+      "final_answer": "wind direction",
+      "Hits@Hard": 0.0,
+      "F1": 0.6666666666666666
+    },
+    {
+      "id": "train_0103",
+      "final_answer": "wind power density",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0106",
+      "final_answer": "hourly solar radiation",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0114",
+      "final_answer": "Weibull distribution",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0115",
+      "final_answer": "wind power density",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0117",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0123",
+      "final_answer": "sensitivity analysis for \"Objectively choose sufficient ensemble size\"",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0127",
+      "final_answer": "wind power density",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0134",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0136",
+      "final_answer": "Root mean square error (RMSE), Percentage error",
+      "Hits@Hard": 0.0,
+      "F1": 0.8
+    },
+    {
+      "id": "train_0141",
+      "final_answer": "Naama",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0143",
+      "final_answer": "wind direction",
+      "Hits@Hard": 0.0,
+      "F1": 0.6666666666666666
+    },
+    {
+      "id": "train_0144",
+      "final_answer": "Weibull distribution",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0147",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0150",
+      "final_answer": "1.156, 1.293 at 10 m, 1.316, 1.340, 1.438, 1.528, 2.606, 2.734, 2.841, 2.996",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0158",
+      "final_answer": "Solar radiation",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0161",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0162",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0168",
+      "final_answer": "wind power density",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0170",
+      "final_answer": "King Abdulaziz International Airport",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0172",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0173",
+      "final_answer": "wind power density",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0176",
+      "final_answer": "Hydro energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0178",
+      "final_answer": "Kolmogorov-Smirnov statistic",
+      "Hits@Hard": 0.0,
+      "F1": 0.6666666666666666
+    },
+    {
+      "id": "train_0184",
+      "final_answer": "cluster analysis",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0185",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0187",
+      "final_answer": "wind-speed extrapolation relation",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0190",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0191",
+      "final_answer": "1.161927 at 10 m, 1.213606 at 10 m, 1.302213 at 10 m, 1.323906 at 10 m, 1.434561 at 10 m, 1.450417 at 10 m, 1.531449 at 10 m, 1.538333 at 10 m, 1.545203 at 10 m, 1.599999 at 10 m, 1.638889 at 10 m, 1.699999 at 10 m, 1.750000 at 10 m, 1.800000 at 10 m, 1.850000 at 10 m, 1.900000 at 10 m, 1.950000 at 10 m, 2.000000 at 10 m, 2.050000 at 10 m, 2.100000 at 10 m, 2.150000 at 10 m, 2.200000 at 10 m, 2.250000 at 10 m, 2.300000 at 10 m, 2.350000 at 10 m, 2.400000 at 10 m, 2.450000 at 10 m, 2.500000 at 10 m, 2.550000 at 10 m, 2.600000 at 10 m, 2.650000 at 10 m, 2.700000 at 10 m, 2.750000 at 10 m, 2.800000 at 10 m, 2.850000 at 10 m, 2.900000 at 10 m, 2.950000 at 10 m, 3.000000 at 10 m, 3.050000 at 10 m, 3.100000 at 10 m, 3.150000 at 10 m, 3.200000 at 10 m, 3.250000 at 10 m, 3.300000 at 10 m, 3.350000 at 10 m, 3.400000 at 10 m, 3.450000 at 10 m, 3.500000 at 10 m, 3.550000 at 10 m, 3.600000 at 10 m, 3.650000 at 10 m, 3.",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0198",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0200",
+      "final_answer": "wind power density",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0203",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0204",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0206",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0207",
+      "final_answer": "Dar es Salaam",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0208",
+      "final_answer": "small hydropower plant",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0210",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0212",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0214",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0225",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0227",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0230",
+      "final_answer": "Mean power output, Capacity factor",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0235",
+      "final_answer": "wind power density",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0236",
+      "final_answer": "Solar radiation",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0238",
+      "final_answer": "wind power density",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0239",
+      "final_answer": "Sakarya",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0240",
+      "final_answer": "wind power density",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0242",
+      "final_answer": "wind direction",
+      "Hits@Hard": 0.0,
+      "F1": 0.6666666666666666
+    },
+    {
+      "id": "train_0244",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0245",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0246",
+      "final_answer": "Adrar Weather station",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0248",
+      "final_answer": "wind power density",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0255",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0258",
+      "final_answer": "Solar radiation",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0264",
+      "final_answer": "Bergey Excel-S wind turbine, Bergey XL1 wind turbine, Enercon E33 wind turbine, Fuhrlander FL wind turbine",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0271",
+      "final_answer": "1.038633, 1.161927, 1.213606, 1.302213, 1.323906, 1.353634, 1.399506, 1.434561, 1.450417, 1.531449, 1.545203, 2.624117, 2.706503, 2.820988, 2.841391, 2.926870, 2.995890",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0275",
+      "final_answer": "wind power density",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0277",
+      "final_answer": "wind power density",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0279",
+      "final_answer": "Coefficient of determination (R²), Kolmogorov-Smirnov statistic, Akaike information criterion (AIC), Root mean square error (RMSE)",
+      "Hits@Hard": 1.0,
+      "F1": 0.888888888888889
+    },
+    {
+      "id": "train_0281",
+      "final_answer": "wind direction",
+      "Hits@Hard": 0.0,
+      "F1": 0.6666666666666666
+    },
+    {
+      "id": "train_0287",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0292",
+      "final_answer": "wind power density",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0293",
+      "final_answer": "Weibull distribution",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0300",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0304",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0305",
+      "final_answer": "wind power density",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0306",
+      "final_answer": "Kaberten wind farm",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0307",
+      "final_answer": "wind direction",
+      "Hits@Hard": 0.0,
+      "F1": 0.6666666666666666
+    },
+    {
+      "id": "train_0315",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0318",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0321",
+      "final_answer": "wind direction",
+      "Hits@Hard": 0.0,
+      "F1": 0.6666666666666666
+    },
+    {
+      "id": "train_0324",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0330",
+      "final_answer": "wind power density",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0332",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0334",
+      "final_answer": "Solar radiation",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0336",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0337",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0348",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0355",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0356",
+      "final_answer": "Southwest Whisper 500 wind turbine, Bergey XL.1 wind turbine",
+      "Hits@Hard": 0.0,
+      "F1": 0.6666666666666666
+    },
+    {
+      "id": "train_0357",
+      "final_answer": "wind direction",
+      "Hits@Hard": 0.0,
+      "F1": 0.6666666666666666
+    },
+    {
+      "id": "train_0359",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0367",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0370",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0373",
+      "final_answer": "wind power density",
+      "Hits@Hard": 0.0,
+      "F1": 0.2857142857142857
+    },
+    {
+      "id": "train_0385",
+      "final_answer": "run-of-river hydropower plant",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0386",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0387",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0395",
+      "final_answer": "Solar energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0396",
+      "final_answer": "sensitivity analysis for \"assess hybrid calibration benefit\"",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0398",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0399",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0400",
+      "final_answer": "annual",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0415",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0420",
+      "final_answer": "Wind power plant",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0422",
+      "final_answer": "Wind power plant",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0426",
+      "final_answer": "annual",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0427",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0430",
+      "final_answer": "Kaberten wind farm",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0435",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0437",
+      "final_answer": "wind farm",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0440",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0443",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0445",
+      "final_answer": "Rayleigh distribution",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0450",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0451",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0458",
+      "final_answer": "Kano",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0460",
+      "final_answer": "wind power plant",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0465",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0467",
+      "final_answer": "Opeki minimum-flow Francis plant, Opeki minimum-flow Propeller plant",
+      "Hits@Hard": 1.0,
+      "F1": 0.6666666666666666
+    },
+    {
+      "id": "train_0468",
+      "final_answer": "wind power density",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0469",
+      "final_answer": "wind power density",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0473",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0477",
+      "final_answer": "wind energy system",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0487",
+      "final_answer": "hourly mean wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0488",
+      "final_answer": "Energy production",
+      "Hits@Hard": 0.0,
+      "F1": 0.6666666666666666
+    },
+    {
+      "id": "train_0489",
+      "final_answer": "wind power density",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0490",
+      "final_answer": "Solar energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0491",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0493",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0495",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0505",
+      "final_answer": "wind power density",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0509",
+      "final_answer": "İzmir–Aliağa",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0511",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0514",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0519",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0520",
+      "final_answer": "Opeki average-flow Kaplan plant",
+      "Hits@Hard": 1.0,
+      "F1": 0.4
+    },
+    {
+      "id": "train_0527",
+      "final_answer": "Wind power plant",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0528",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0533",
+      "final_answer": "wind power density",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0540",
+      "final_answer": "2.39",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0543",
+      "final_answer": "annual",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0546",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0554",
+      "final_answer": "Jhampir-FFC",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0573",
+      "final_answer": "Gilgel-Beles site2 run-of-river micro-hydropower system, Gilgel-Beles site7 run-of-river micro-hydropower system, Gilgel-Beles site8 run-of-river micro-hydropower system",
+      "Hits@Hard": 1.0,
+      "F1": 0.4615384615384615
+    },
+    {
+      "id": "train_0575",
+      "final_answer": "wind power density",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0576",
+      "final_answer": "wind power density",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0579",
+      "final_answer": "wind power density",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0582",
+      "final_answer": "Wind power plant",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0584",
+      "final_answer": "wind direction",
+      "Hits@Hard": 0.0,
+      "F1": 0.6666666666666666
+    },
+    {
+      "id": "train_0586",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0587",
+      "final_answer": "Percentage error",
+      "Hits@Hard": 0.0,
+      "F1": 0.5
+    },
+    {
+      "id": "train_0590",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0592",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0596",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0603",
+      "final_answer": "wind speed",
+      "Hits@Hard": 0.0,
+      "F1": 0.5
+    },
+    {
+      "id": "train_0604",
+      "final_answer": "wind power density",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0606",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0611",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0616",
+      "final_answer": "1.156, 1.293 at 10 m, 1.316, 1.438, 1.528, 2.542, 2.624, 2.707, 2.821 at 10 m",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0618",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0620",
+      "final_answer": "water discharge",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0621",
+      "final_answer": "Akaike information criterion (AIC), Bayesian information criterion (BIC), Coefficient of determination (R²)",
+      "Hits@Hard": 1.0,
+      "F1": 0.8571428571428571
+    },
+    {
+      "id": "train_0623",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0627",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0630",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0631",
+      "final_answer": "Koluama",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0637",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0641",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0642",
+      "final_answer": "sensitivity analysis",
+      "Hits@Hard": 1.0,
+      "F1": 0.6666666666666666
+    },
+    {
+      "id": "train_0643",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0646",
+      "final_answer": "Solar energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0649",
+      "final_answer": "wind power density",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0650",
+      "final_answer": "wind power density",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0655",
+      "final_answer": "Kaberten wind farm",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0662",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0664",
+      "final_answer": "water discharge",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0668",
+      "final_answer": "wind resource assessment",
+      "Hits@Hard": 0.0,
+      "F1": 0.6666666666666666
+    },
+    {
+      "id": "train_0669",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0672",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0673",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0680",
+      "final_answer": "Hydro energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0687",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0690",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0691",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0704",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0706",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0707",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0709",
+      "final_answer": "İzmir–Aliağa",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0712",
+      "final_answer": "wind power density",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0713",
+      "final_answer": "wind direction analysis for \"Assess the direction from which wind blows and characterize dominant...\", seasonal mean analysis for \"Analyze wind-speed classes to support selection of a suitable turbine...\", turbulence intensity analysis for \"Characterize wind regularity in Senegal on a seasonal time scale\", Weibull distribution application for \"Assess wind potential and calculate wind power density across Senegal...\", Weibull distribution application for \"Compare ERA5 Weibull parameters and wind power density with...\", Weibull distribution application for \"Compare station-derived Weibull parameters and wind power density...\"",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0714",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0720",
+      "final_answer": "wind power density",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0721",
+      "final_answer": "Solar energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0722",
+      "final_answer": "wind power density",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0723",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0724",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0726",
+      "final_answer": "Capacity factor",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0728",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0731",
+      "final_answer": "Grand Ethiopian Renaissance Dam",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0734",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0735",
+      "final_answer": "wind power density",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0742",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0743",
+      "final_answer": "small hydropower plant",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0747",
+      "final_answer": "wind energy density",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0752",
+      "final_answer": "wind power density",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0758",
+      "final_answer": "2.39, 2.69, 2.73, 2.99, 3.13, 3.36",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0760",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0761",
+      "final_answer": "wind power density",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0765",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0767",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0769",
+      "final_answer": "wind power density",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0770",
+      "final_answer": "wind power density",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0772",
+      "final_answer": "Solar radiation",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0775",
+      "final_answer": "Garoua",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0780",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0784",
+      "final_answer": "wind power density",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0793",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0804",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0806",
+      "final_answer": "study \"A transfer method to estimate hub-height wind speed from 10 meters wind speed based on machine learning\"",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0811",
+      "final_answer": "Jhampir-FFC",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0812",
+      "final_answer": "global solar radiation",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0814",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0815",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0816",
+      "final_answer": "small hydropower plant",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0820",
+      "final_answer": "wind direction",
+      "Hits@Hard": 0.0,
+      "F1": 0.6666666666666666
+    },
+    {
+      "id": "train_0829",
+      "final_answer": "Hydro energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0830",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0844",
+      "final_answer": "District of Maroua",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0848",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0850",
+      "final_answer": "GS wind mast",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0851",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0854",
+      "final_answer": "Wind power density",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0856",
+      "final_answer": "wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0863",
+      "final_answer": "wind direction",
+      "Hits@Hard": 1.0,
+      "F1": 0.6666666666666666
+    },
+    {
+      "id": "train_0864",
+      "final_answer": "Kaberten wind farm",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0865",
+      "final_answer": "study \"Analysis of wind speed characteristics using different distribution models in Medan City - Indonesia\"",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0904",
+      "final_answer": "Ankara",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0905",
+      "final_answer": "wind power plant",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0908",
+      "final_answer": "2.39, 2.73, 2.89, 2.99, 3.13, 3.36",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0910",
+      "final_answer": "hourly",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0926",
+      "final_answer": "Solar radiation",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0928",
+      "final_answer": "Meteorological station Poprad",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0947",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0957",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0977",
+      "final_answer": "Weibull distribution",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0983",
+      "final_answer": "Mean absolute bias error (MABE), Root mean square error (RMSE), Chi-square statistic",
+      "Hits@Hard": 0.0,
+      "F1": 0.7499999999999999
+    },
+    {
+      "id": "train_0986",
+      "final_answer": "Wind power density",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0991",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_0994",
+      "final_answer": "Solar radiation",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_0999",
+      "final_answer": "1.025, 1.156, 1.293 at 10 m, 1.316, 1.340, 1.438, 1.528, 2.606, 2.707, 2.734, 2.821 at 10 m, 2.841, 2.924, 3.027",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_1001",
+      "final_answer": "observation 015",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_1018",
+      "final_answer": "Annual energy production (AEP)",
+      "Hits@Hard": 0.0,
+      "F1": 0.6666666666666666
+    },
+    {
+      "id": "train_1024",
+      "final_answer": "Dar es Salaam",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1029",
+      "final_answer": "Capacity factor, Volumetric flow rate",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1036",
+      "final_answer": "Wind power density",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1037",
+      "final_answer": "Solar radiation",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_1038",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1054",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1060",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1062",
+      "final_answer": "Mean bias error (MBE), Mean percentage error (MPE), Global performance indicator (GPI), Root mean square error (RMSE)",
+      "Hits@Hard": 0.0,
+      "F1": 0.888888888888889
+    },
+    {
+      "id": "train_1070",
+      "final_answer": "Solar energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1074",
+      "final_answer": "Bagisli HPP",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1092",
+      "final_answer": "Solar radiation",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_1096",
+      "final_answer": "run-of-river power plant",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_1108",
+      "final_answer": "Sombriero run-of-river micro-hydropower scheme",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1109",
+      "final_answer": "Kolmogorov-Smirnov statistic, Root mean square error (RMSE)",
+      "Hits@Hard": 0.0,
+      "F1": 0.6666666666666666
+    },
+    {
+      "id": "train_1112",
+      "final_answer": "hourly mean wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1120",
+      "final_answer": "Meteorological station Poprad",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1121",
+      "final_answer": "İzmir–Aliağa",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1132",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1133",
+      "final_answer": "global solar radiation",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1139",
+      "final_answer": "Sa Kaeo residential PV-wind hybrid",
+      "Hits@Hard": 0.0,
+      "F1": 0.5
+    },
+    {
+      "id": "train_1140",
+      "final_answer": "Zahedan",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1144",
+      "final_answer": "Solar radiation",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_1147",
+      "final_answer": "hybrid solar-wind energy system",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1156",
+      "final_answer": "wind speed",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_1161",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1181",
+      "final_answer": "Kaberten wind farm",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1188",
+      "final_answer": "Capacity factor",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1191",
+      "final_answer": "wind power density",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_1202",
+      "final_answer": "Weibull distribution",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1208",
+      "final_answer": "Wind energy, Solar energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1214",
+      "final_answer": "Capacity factor, Energy production",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1215",
+      "final_answer": "Solar radiation",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_1217",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1220",
+      "final_answer": "documentary analysis, RES-E policy review, scenario analysis",
+      "Hits@Hard": 1.0,
+      "F1": 0.5
+    },
+    {
+      "id": "train_1222",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1224",
+      "final_answer": "Akaike information criterion (AIC), Bayesian information criterion (BIC), Coefficient of determination (R²), Kolmogorov-Smirnov statistic",
+      "Hits@Hard": 1.0,
+      "F1": 0.8
+    },
+    {
+      "id": "train_1231",
+      "final_answer": "horizontal wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1247",
+      "final_answer": "Bursa",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1253",
+      "final_answer": "Solar radiation",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_1261",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1264",
+      "final_answer": "Solar radiation",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_1271",
+      "final_answer": "Capacity factor, Volumetric flow rate",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1290",
+      "final_answer": "wind speed",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_1300",
+      "final_answer": "wind resource assessment",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1301",
+      "final_answer": "Root mean square error (RMSE), Kolmogorov-Smirnov statistic",
+      "Hits@Hard": 0.0,
+      "F1": 0.8
+    },
+    {
+      "id": "train_1317",
+      "final_answer": "Solar energy system",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_1325",
+      "final_answer": "wind resource assessment",
+      "Hits@Hard": 0.0,
+      "F1": 0.6666666666666666
+    },
+    {
+      "id": "train_1328",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1331",
+      "final_answer": "hydropower production",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1348",
+      "final_answer": "Wind power plant",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_1355",
+      "final_answer": "study \"Wind energy potential assessment in Naxos Island - Greece\"",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1362",
+      "final_answer": "SolarTechLab grid-connected PV system",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1371",
+      "final_answer": "Solar energy system",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_1374",
+      "final_answer": "extraterrestrial solar radiation",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_1375",
+      "final_answer": "horizontal wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1380",
+      "final_answer": "Mean power output, Annual energy production (AEP)",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1385",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1388",
+      "final_answer": "2.39, 2.73, 2.99, 3.13, 3.16, 3.36",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_1395",
+      "final_answer": "small hydropower plant (SHP)",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_1396",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1401",
+      "final_answer": "2.39, 2.73, 3.08, 3.13, 3.36",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_1403",
+      "final_answer": "annual",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1422",
+      "final_answer": "Capacity factor, Volumetric flow rate",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1425",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1428",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1431",
+      "final_answer": "small hydropower plant (SHP)",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_1436",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1442",
+      "final_answer": "Refsdal hydropower system",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1444",
+      "final_answer": "hourly",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1457",
+      "final_answer": "Solar radiation",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_1458",
+      "final_answer": "horizontal wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1464",
+      "final_answer": "wind resource assessment, wind turbine performance assessment",
+      "Hits@Hard": 0.0,
+      "F1": 0.8
+    },
+    {
+      "id": "train_1468",
+      "final_answer": "Djibouti-city",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1475",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1481",
+      "final_answer": "Wind power density",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1486",
+      "final_answer": "Wind power density",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1507",
+      "final_answer": "Wind power density",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_1513",
+      "final_answer": "Weibull distribution",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1514",
+      "final_answer": "Grid-connected wind power system, Stand-alone wind power application",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1517",
+      "final_answer": "Sakarya",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1518",
+      "final_answer": "14.5, 46.3, 58.3",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_1521",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1522",
+      "final_answer": "study \"Statistical analysis of wind energy potential using different estimation methods for Weibull parameters: a...\"",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1527",
+      "final_answer": "small hydropower plant",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1534",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1540",
+      "final_answer": "Kousseri",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1550",
+      "final_answer": "Adrar Weather station",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1561",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1569",
+      "final_answer": "wind power plant",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_1577",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1592",
+      "final_answer": "study \"Wind energy potential assessment in Naxos Island - Greece\"",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1604",
+      "final_answer": "wind power density",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_1612",
+      "final_answer": "global solar radiation",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1614",
+      "final_answer": "Nepal",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_1623",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1631",
+      "final_answer": "Jhampir-FFC",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1636",
+      "final_answer": "Wind power plant",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_1645",
+      "final_answer": "Wind energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1653",
+      "final_answer": "wind farm",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_1656",
+      "final_answer": "Multi-Criteria Analysis",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_1670",
+      "final_answer": "small hydropower plant",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1673",
+      "final_answer": "1.156, 1.293 at 10 m, 1.316, 1.384, 1.438, 1.528, 2.606, 2.624, 2.707, 2.734, 2.821, 3.027",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_1674",
+      "final_answer": "2.39, 2.73, 2.99, 3.13, 3.36",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_1683",
+      "final_answer": "Solar radiation",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_1684",
+      "final_answer": "wind power plant",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_1697",
+      "final_answer": "wind power plant",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_1701",
+      "final_answer": "Wind power density",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_1702",
+      "final_answer": "wind direction",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1713",
+      "final_answer": "Solar radiation",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_1722",
+      "final_answer": "wind power density",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_1730",
+      "final_answer": "Garoua",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1733",
+      "final_answer": "Hydro energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1735",
+      "final_answer": "study \"Statistical analysis of wind energy potential using different estimation methods for Weibull parameters: a...\"",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1740",
+      "final_answer": "Djibouti-city",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1761",
+      "final_answer": "Wind energy, Solar energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1762",
+      "final_answer": "innovation-system analysis",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_1763",
+      "final_answer": "wind power density",
+      "Hits@Hard": 1.0,
+      "F1": 0.6666666666666666
+    },
+    {
+      "id": "train_1768",
+      "final_answer": "Hydro energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1772",
+      "final_answer": "sensitivity analysis",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1792",
+      "final_answer": "global solar radiation",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1793",
+      "final_answer": "Hydro energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1797",
+      "final_answer": "wind direction",
+      "Hits@Hard": 1.0,
+      "F1": 0.6666666666666666
+    },
+    {
+      "id": "train_1799",
+      "final_answer": "Wind power plant",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_1804",
+      "final_answer": "binary logistic regression, regression analysis",
+      "Hits@Hard": 1.0,
+      "F1": 0.6666666666666666
+    },
+    {
+      "id": "train_1810",
+      "final_answer": "wind power plant",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_1811",
+      "final_answer": "Offshore wind power generation in Benin Republic's EEZ",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1816",
+      "final_answer": "wind power plant",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_1826",
+      "final_answer": "Jeddah",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1832",
+      "final_answer": "performance metric \"Energy production\" = 33, performance metric \"Energy production\" = 40.4, performance metric \"Energy production\" = 75.50, performance metric \"Mean power output\" = 65.11, performance metric \"Night-time production relative to daytime...\" = 43.1, performance metric reported as \"The lowest monthly value was recorded in September\"",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_1837",
+      "final_answer": "wind farm",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_1842",
+      "final_answer": "analysis of variance (ANOVA), correlation analysis",
+      "Hits@Hard": 1.0,
+      "F1": 0.5
+    },
+    {
+      "id": "train_1847",
+      "final_answer": "Wind power plant",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_1851",
+      "final_answer": "Jhampir-FFC",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1864",
+      "final_answer": "Chi-square statistic, Root mean square error (RMSE), Percentage error",
+      "Hits@Hard": 0.0,
+      "F1": 0.8571428571428571
+    },
+    {
+      "id": "train_1865",
+      "final_answer": "District of Maroua",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1875",
+      "final_answer": "Kolmogorov-Smirnov statistic, Chi-square statistic, Power density error, Root mean square error (RMSE)",
+      "Hits@Hard": 0.0,
+      "F1": 0.888888888888889
+    },
+    {
+      "id": "train_1882",
+      "final_answer": "Umeälven hydropower system",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1885",
+      "final_answer": "Solar radiation",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_1903",
+      "final_answer": "Solar radiation",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "train_1906",
+      "final_answer": "Kousseri",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1915",
+      "final_answer": "global solar radiation",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1918",
+      "final_answer": "study \"Modelling the Wind Speed Using Exponentiated Weibull Distribution: Case Study of Poprad-Tatry - Slovakia\"",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1919",
+      "final_answer": "Wind power density",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1934",
+      "final_answer": "Root mean square error (RMSE), Chi-square statistic",
+      "Hits@Hard": 0.0,
+      "F1": 0.8
+    },
+    {
+      "id": "train_1935",
+      "final_answer": "Ain Salah",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "train_1936",
+      "final_answer": "Percentage error",
+      "Hits@Hard": 0.0,
+      "F1": 0.4
+    },
+    {
+      "id": "val_0002",
+      "final_answer": "study \"A transfer method to estimate hub-height wind speed from 10 meters wind speed based on machine learning\"",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "val_0027",
+      "final_answer": "Solar radiation",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "val_0028",
+      "final_answer": "Wind power density",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "val_0035",
+      "final_answer": "hourly",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "val_0039",
+      "final_answer": "PV energy-storage power station",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "val_0040",
+      "final_answer": "small hydropower plant",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "val_0055",
+      "final_answer": "Solar radiation",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "val_0059",
+      "final_answer": "Energy production",
+      "Hits@Hard": 0.0,
+      "F1": 0.6666666666666666
+    },
+    {
+      "id": "val_0060",
+      "final_answer": "global solar radiation",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "val_0068",
+      "final_answer": "water discharge",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "val_0072",
+      "final_answer": "horizontal wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "val_0073",
+      "final_answer": "wind speed",
+      "Hits@Hard": 0.0,
+      "F1": 0.6666666666666666
+    },
+    {
+      "id": "val_0074",
+      "final_answer": "Coefficient of determination (R²)",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "val_0080",
+      "final_answer": "wet-cooled grid-connected concentrated solar power plant",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "val_0096",
+      "final_answer": "GIBE I, GIBE II",
+      "Hits@Hard": 1.0,
+      "F1": 0.6666666666666666
+    },
+    {
+      "id": "val_0099",
+      "final_answer": "wind resource assessment",
+      "Hits@Hard": 1.0,
+      "F1": 0.6666666666666666
+    },
+    {
+      "id": "val_0112",
+      "final_answer": "Kano",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "val_0115",
+      "final_answer": "wind energy system",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "val_0117",
+      "final_answer": "Oyanmi feasible SHP portfolio",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "val_0120",
+      "final_answer": "1.025, 1.156, 1.293, 1.316, 1.340, 1.384, 1.419, 1.438, 2.542, 2.606, 2.619, 2.707, 2.841, 3.027",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "val_0129",
+      "final_answer": "wind direction",
+      "Hits@Hard": 1.0,
+      "F1": 0.6666666666666666
+    },
+    {
+      "id": "val_0130",
+      "final_answer": "Photovoltaic system",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "val_0139",
+      "final_answer": "Alasaba",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "val_0140",
+      "final_answer": "wind energy system \"Adama II wind farm\", wind energy system \"Assela wind farm\", wind energy system \"Debre Birhan wind farm\", wind energy system \"Galema I wind farm\", wind energy system \"Mesobo-Harena wind farm\"",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "val_0143",
+      "final_answer": "Meteorological station Poprad",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "val_0148",
+      "final_answer": "Mean power output, Capacity factor",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "val_0156",
+      "final_answer": "wind power density",
+      "Hits@Hard": 0.0,
+      "F1": 0.6666666666666666
+    },
+    {
+      "id": "val_0162",
+      "final_answer": "Solar energy system",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "val_0172",
+      "final_answer": "Energy production",
+      "Hits@Hard": 0.0,
+      "F1": 0.6666666666666666
+    },
+    {
+      "id": "val_0184",
+      "final_answer": "Wind power density",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "val_0187",
+      "final_answer": "wind resource assessment",
+      "Hits@Hard": 1.0,
+      "F1": 0.6666666666666666
+    },
+    {
+      "id": "val_0188",
+      "final_answer": "Coefficient of determination (R²)",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "val_0236",
+      "final_answer": "Opeki average-flow Francis plant, Opeki minimum-flow Propeller plant",
+      "Hits@Hard": 1.0,
+      "F1": 0.6666666666666666
+    },
+    {
+      "id": "test_0012",
+      "final_answer": "Solar radiation",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "test_0029",
+      "final_answer": "Hydro energy",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "test_0035",
+      "final_answer": "Percentage error",
+      "Hits@Hard": 0.0,
+      "F1": 0.5
+    },
+    {
+      "id": "test_0048",
+      "final_answer": "study \"Statistical analysis of wind characteristics and wind energy potential in Hong Kong\"",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "test_0052",
+      "final_answer": "Upper Benue potential small-hydropower dams",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "test_0057",
+      "final_answer": "Wind power density",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "test_0064",
+      "final_answer": "Small-scale wind-to-electricity power generation at Koluama",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "test_0065",
+      "final_answer": "study \"Statistical analysis of wind energy potential using different estimation methods for Weibull parameters: a...\"",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "test_0067",
+      "final_answer": "Bamenda 20 kW solar PV system",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "test_0070",
+      "final_answer": "Kaberten wind farm",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "test_0085",
+      "final_answer": "Kolmogorov-Smirnov statistic, Mean absolute error (MAE)",
+      "Hits@Hard": 0.0,
+      "F1": 0.6666666666666666
+    },
+    {
+      "id": "test_0094",
+      "final_answer": "horizontal wind speed",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "test_0095",
+      "final_answer": "Capacity factor, Volumetric flow rate",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "test_0099",
+      "final_answer": "observation 015",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "test_0100",
+      "final_answer": "2.39, 2.51, 2.73",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "test_0105",
+      "final_answer": "wind power plant",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "test_0108",
+      "final_answer": "wind resource assessment",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "test_0127",
+      "final_answer": "Chi-square statistic, Kolmogorov-Smirnov statistic, Power density error, Root mean square error (RMSE)",
+      "Hits@Hard": 0.0,
+      "F1": 0.8
+    },
+    {
+      "id": "test_0134",
+      "final_answer": "Wind power density",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "test_0138",
+      "final_answer": "Sakarya",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "test_0147",
+      "final_answer": "District of Maroua",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "test_0148",
+      "final_answer": "sensitivity analysis for \"test ranking robustness\"",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "test_0156",
+      "final_answer": "seasonal mean analysis for \"Identify high- and low-radiation seasons and their drivers\", cluster analysis for \"Identify main daily solar-radiation profiles and associated sky...\"",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "test_0159",
+      "final_answer": "Zahedan",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "test_0165",
+      "final_answer": "Mean power output, Capacity factor",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "test_0170",
+      "final_answer": "Weibull distribution",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "test_0175",
+      "final_answer": "observation 015 of paper R712555, observation 005 of paper R712555, observation 006 of paper R712555, observation 1.669 at 10 m, observation 1.801 at 10 m, observation 1.839 at 10 m, observation 1.710 at 10 m, observation 2.329 at 10 m",
+      "Hits@Hard": 1.0,
+      "F1": 0.43478260869565216
+    },
+    {
+      "id": "test_0184",
+      "final_answer": "wind farm",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "test_0193",
+      "final_answer": "11.523 at 40 m, 5.24 at 40 m, 5.83 at 40 m",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "test_0195",
+      "final_answer": "Jebba hydropower system, Kainji hydropower system",
+      "Hits@Hard": 1.0,
+      "F1": 1.0
+    },
+    {
+      "id": "test_0208",
+      "final_answer": "wind power density",
+      "Hits@Hard": 0.0,
+      "F1": 0.5
+    },
+    {
+      "id": "test_0220",
+      "final_answer": "wind energy system \"Bergey XL.1 wind turbine\"",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    },
+    {
+      "id": "test_0235",
+      "final_answer": "wind power plant",
+      "Hits@Hard": 0.0,
+      "F1": 0.0
+    }
+  ]
+}
