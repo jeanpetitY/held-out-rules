@@ -1,0 +1,10 @@
+THIRDWAVE experiment 1 — held-out rule families
+seed: 42
+questions: train 1940 (80.10%), test 482 (19.90%)
+AMIE rule IDs represented: train 90, test 74
+alpha-equivalent rule signatures: train 90, test 74
+near-rule families (constants abstracted): train 82, test 72
+new CoTs generated only for moved val/test questions: 419
+reused existing train CoTs: 1521
+context facts/question: mean 50.2, min 4, max 60
+overlap checks (all must be 0): question_ids=0, target_facts=0, exact_rules=0, near_rule_families=0

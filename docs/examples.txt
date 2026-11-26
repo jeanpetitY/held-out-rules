@@ -1,0 +1,59 @@
+### train_0001 (train; rule r42)
+
+[SYSTEM]
+You answer questions about renewable energy studies using the facts of a knowledge graph. Some facts are missing from the graph and must be inferred from the others. Write each answer exactly as the name appears in the facts. If there are several answers, separate them with commas.
+
+[USER]
+Facts:
+- (descriptive application 009 of paper R707456, reported in study, the study "Comparison of bivariate distribution construction approaches for analysing wind speed and direction data" (paper R707456))
+- (the evaluation result 12.167 (paper R707456), result of metric, Root mean square error (RMSE))
+- (descriptive application 009 of paper R707456, uses dataset, dataset 002 of paper R707456)
+- (the location "Green R" (paper R707456), located in country, United States)
+- (descriptive application 009 of paper R707456, applied to variable, wind direction)
+- (descriptive application 009 of paper R707456, applied to variable, wind speed)
+- (descriptive application 009 of paper R707456, applied at location, the location "Green R" (paper R707456))
+- (descriptive application 009 of paper R707456, uses estimation method, Least squares method)
+- (descriptive application 009 of paper R707456, has evaluation result, the evaluation result 12.167 (paper R707456))
+- (descriptive application 009 of paper R707456, has evaluation result, the evaluation result 0.810 (paper R707456))
+- (descriptive application 009 of paper R707456, applies model, angular-linear inverse-Gaussian-lognormal distribution with 3 von Mises components)
+
+Question: Which location does the evaluation result 12.167 (paper R707456) refer to?
+
+[REFERENCE ANSWER]
+Green R
+
+[METAMINE TARGET]
+<think>
+The question asks for the 'at location' of the evaluation result 12.167 (paper R707456).
+Facts in the knowledge graph:
+- (descriptive application 009 of paper R707456, applied at location, the location "Green R" (paper R707456))
+- (descriptive application 009 of paper R707456, has evaluation result, the evaluation result 12.167 (paper R707456))
+- (the location "Green R" (paper R707456), located in country, United States)
+Rule (PCA confidence 1.00): If (C, applied at location, B) and (C, has evaluation result, A) and (B, located in country, United States), then (A, at location, B). Here A is an evaluation result, B is a location, C is a descriptive application.
+With A = the evaluation result 12.167 (paper R707456), B = the location "Green R" (paper R707456), C = descriptive application 009 of paper R707456, every condition of the rule holds.
+Therefore: (the evaluation result 12.167 (paper R707456), at location, Green R).
+</think>
+
+Green R
+
+[NO-COT TARGET]
+Green R
+
+### train_1070 (test; rule r45)
+
+[SYSTEM]
+You answer questions about renewable energy studies using the facts of a knowledge graph. Some facts are missing from the graph and must be inferred from the others. Write each answer exactly as the name appears in the facts. If there are several answers, separate them with commas.
+
+[USER]
+Facts:
+- (the k-means solar-radiation zoning application for "delineate solar-radiation zones" (paper R1563330), applied to variable, relative sunshine duration)
+- (the k-means solar-radiation zoning application for "delineate solar-radiation zones" (paper R1563330), uses dataset, the dataset "China_solar-radiation_station_data" (paper R1563330))
+- (the study "Solar radiation zoning and daily global radiation models for regions with only surface meteorological..." (paper R1563330), analyzes energy resource, Solar energy)
+- (the k-means solar-radiation zoning application for "delineate solar-radiation zones" (paper R1563330), applied at location, the location "China" (paper R1563330))
+- (the k-means solar-radiation zoning application for "delineate solar-radiation zones" (paper R1563330), applies model, k-means solar-radiation zoning)
+- (the k-means solar-radiation zoning application for "delineate solar-radiation zones" (paper R1563330), reported in study, the study "Solar radiation zoning and daily global radiation models for regions with only surface meteorological..." (paper R1563330))
+
+Question: Which energy resource does relative sunshine duration characterize?
+
+[REFERENCE ANSWER]
+Solar energy
