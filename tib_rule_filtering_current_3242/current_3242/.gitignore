@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+gpt/
+runs/
+slurm-*.out
+slurm-*.err
+prepared/*/train_cot.jsonl
+prepared/*/val_cot.jsonl
+prepared/*/ready.json

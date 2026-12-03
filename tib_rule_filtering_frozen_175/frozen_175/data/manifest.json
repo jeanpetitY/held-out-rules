@@ -1,0 +1,15 @@
+{
+  "dataset": "frozen_175",
+  "rules_to_sparkle": 175,
+  "counts": {
+    "train": 1733,
+    "val": 207,
+    "test": 482
+  },
+  "seed": 42,
+  "source_train_validation_queries_overlapping_test": 7,
+  "train_rules": 90,
+  "test_rules": 74,
+  "question_source": "frozen BRINK questions",
+  "same_withheld_fact_and_direction_in_both_test_sets": 53
+}
