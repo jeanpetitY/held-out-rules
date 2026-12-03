@@ -29,7 +29,12 @@ if [[ -z "${HF_TOKEN:-}" && -n "${TOKEN_HUB:-}" ]]; then
   export HF_TOKEN="$TOKEN_HUB"
 fi
 
-uv venv --python "$PYTHON"
+if [[ ! -d .venv ]]; then
+  uv venv --python "$PYTHON"
+elif [[ ! -x .venv/bin/python ]]; then
+  print -u2 ".venv existe mais ne contient pas d'interpréteur Python utilisable"
+  exit 1
+fi
 uv pip install --python .venv/bin/python -r requirements_tib.txt
 .venv/bin/python run_experiments.py check
 .venv/bin/python run_experiments.py train --model "${MODEL_NAME:-unsloth/Llama-3.2-3B-Instruct}"

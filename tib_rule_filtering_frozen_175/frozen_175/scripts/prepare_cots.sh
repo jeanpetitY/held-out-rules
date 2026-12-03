@@ -29,6 +29,11 @@ if [[ -z "${OPENAI_API_KEY:-}" ]]; then
   exit 1
 fi
 
-uv venv --python "$PYTHON"
+if [[ ! -d .venv ]]; then
+  uv venv --python "$PYTHON"
+elif [[ ! -x .venv/bin/python ]]; then
+  print -u2 ".venv existe mais ne contient pas d'interpréteur Python utilisable"
+  exit 1
+fi
 uv pip install --python .venv/bin/python -r requirements_tib.txt
 .venv/bin/python prepare_cots.py --workers "${COT_WORKERS:-4}"

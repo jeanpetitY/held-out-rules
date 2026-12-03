@@ -29,7 +29,12 @@ if [[ -z "${OPENAI_API_KEY:-}" ]]; then
   exit 1
 fi
 
-uv venv --python "$PYTHON"
+if [[ ! -d .venv ]]; then
+  uv venv --python "$PYTHON"
+elif [[ ! -x .venv/bin/python ]]; then
+  print -u2 ".venv existe mais ne contient pas d'interpréteur Python utilisable"
+  exit 1
+fi
 uv pip install --python .venv/bin/python -r requirements_tib.txt
 .venv/bin/python run_experiments.py judge --judge-model "${JUDGE_MODEL:-gpt-5.4-2026-03-05}"
 .venv/bin/python run_experiments.py report
