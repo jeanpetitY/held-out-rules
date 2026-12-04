@@ -36,5 +36,9 @@ elif [[ ! -x .venv/bin/python ]]; then
   exit 1
 fi
 uv pip install --python .venv/bin/python -r requirements_tib.txt
-.venv/bin/python run_experiments.py judge --judge-model "${JUDGE_MODEL:-gpt-5.4-2026-03-05}"
-.venv/bin/python run_experiments.py report
+setup_args=()
+if [[ -n "${SETUPS:-}" ]]; then
+  setup_args=(--setups ${=SETUPS})
+fi
+.venv/bin/python run_experiments.py judge --judge-model "${JUDGE_MODEL:-gpt-5.4-2026-03-05}" "${setup_args[@]}"
+.venv/bin/python run_experiments.py report "${setup_args[@]}"
