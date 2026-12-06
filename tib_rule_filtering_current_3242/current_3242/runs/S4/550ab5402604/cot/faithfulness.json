@@ -1,0 +1,11 @@
+{
+  "setup": "S4",
+  "judge": "gpt-5.4-2026-03-05",
+  "n": 1172,
+  "cot_format_coverage": 1,
+  "reference_faithfulness": 0.90376036079961,
+  "context_faithfulness": 0.5508979359661953,
+  "context_n": 1172,
+  "supported_conclusion_rate": 0.8071672354948806,
+  "contradiction_rate": 0.08959044368600683
+}
