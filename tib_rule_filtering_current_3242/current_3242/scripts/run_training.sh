@@ -5,7 +5,7 @@
 #SBATCH --ntasks=1
 #SBATCH --cpus-per-task=8
 #SBATCH --partition=p_48G
-#SBATCH --gres=gpu:l40s:1
+#SBATCH --gres=gpu:a3090:1
 
 set -euo pipefail
 
