@@ -43,7 +43,7 @@ train_job=$(sbatch --parsable --dependency="afterok:${prepare_job}" scripts/run_
 sbatch --dependency="afterok:${train_job}" scripts/run_evaluation.sh
 ```
 
-The preparation and evaluation jobs use CPU resources and the OpenAI API. The training job requests one L40S GPU and runs all four setups in both No-CoT and CoT modes. Logs are written as `slurm-<job-name>-<job-id>.out` and `.err` in the project directory. Generated CoTs, runs, environments and secrets are excluded from Git.
+The preparation and evaluation jobs use CPU resources and the OpenAI API. The training job requests one A3090 GPU and runs all four setups in both No-CoT and CoT modes. Logs are written as `slurm-<job-name>-<job-id>.out` and `.err` in the project directory. Generated CoTs, runs, environments and secrets are excluded from Git.
 
 ## Run manually from a terminal
 
@@ -64,6 +64,21 @@ Alternatively, open `run_tib.ipynb` in the package directory and run its cells i
 Both packages use GPT-5.4 snapshot `gpt-5.4-2026-03-05` to render one CoT per train or validation question. The same CoT is reused in all four setups. CoT generation checks the answer string, format and declared premise coverage. Semantic faithfulness is evaluated on the model's generated test CoTs after fine-tuning. Only the proof, its rule and the hard answer are sent to the CoT teacher.
 
 Training uses Llama 3.2 3B Instruct in 4-bit with the existing QLoRA settings and seed 42. The limit is 8,192 tokens for the complete sequence, including up to 2,048 generated tokens at test. Validation loss selects the checkpoint over at most three epochs, with early stopping patience two. The runner checks that the entire assistant response is supervised, including the CoT. Each package runs four setups times two modes on its fixed held-out test set. Optional `--setups S3` runs one context condition.
+
+## Publish the fine-tuned adapters to Hugging Face
+
+After training and evaluation are complete, `scripts/publish_hf_models.py` publishes the eight final PEFT adapters: No-CoT and CoT for each setup S1–S4. It creates one repository per adapter and generates a complete model card, `evaluation_results.json`, and `training_summary.json`. Checkpoints and optimizer states are not uploaded.
+
+The token must have write permission. On TIB, load the shared `.env` and run:
+
+```bash
+set -a
+source /nfs/home/jeanpetityvelosb/project/python/Thirdwave/Janice/held_out_rules/.env
+set +a
+.venv/bin/python scripts/publish_hf_models.py --namespace Antajitters
+```
+
+Repositories are public by default and use names such as `held-out-rules-current-3242-s1-nocot`. Pass `--private` to create private repositories, `--repo-prefix NAME` to change the prefix, or `--prepare-only` to generate and inspect the documentation without uploading.
 
 ## Outputs and metrics
 
